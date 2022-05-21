@@ -1,19 +1,4 @@
-Welcome to the skill-tracker-app wiki!
-
-
-<html>
-<head>
-	
-	<title></title>
-	<meta name="generator" content="LibreOffice 6.3.6.2 (Windows)"/>
-	<style type="text/css">
-		@page { size: 8.5in 11in; margin: 0.79in }
-		p { margin-bottom: 0.1in; direction: ltr; line-height: 115%; text-align: left; orphans: 2; widows: 2; background: transparent }
-		a:link { color: #0563c1; text-decoration: underline }
-	</style>
-</head>
-<body lang="en-IN" link="#0563c1" vlink="#800000" dir="ltr">
-
+# BUSINESS REQUIREMENT
 
 User 			Story 			# | User 			Story Name | User 			Story | Development
 -- | -- | -- | --
