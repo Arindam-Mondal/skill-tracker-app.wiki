@@ -1,4 +1,3 @@
-# BUSINESS REQUIREMENT
 
 User 			Story 			# | User 			Story Name | User 			Story | Development
 -- | -- | -- | --
